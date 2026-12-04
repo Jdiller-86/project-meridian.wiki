@@ -116,7 +116,7 @@ City names: Karakorum, Beshbalik, Turfan, Kashgar, Ulaanbaatar, Khovd, Uliastai,
 | Ancient | +1 Defense for Archers |
 | Medieval | Half-cost Navigation, +2 Trade on Coast |
 | Industrial | +1 naval support |
-| Modern | +2 coastal trade (stacks with Banks) |
+| Modern | Coastal trade multiplies with Banks |
 
 | AI personality | Value |
 | --- | --- |
@@ -153,8 +153,8 @@ City names: Washington, New York, Boston, Philadelphia, Baltimore, New Orleans, 
 
 A few civilization bonuses behave slightly differently from how their short descriptions read:
 
-* **Egypt, Ancient (+1 Food on Desert/River):** the map generator doesn't create rivers yet, so in practice this is +1 Food on Desert tiles.
-* **England, Medieval (+2 Trade on Coast):** this already applies from the **Ancient** era. Each worked Coast tile gives +2 trade. The Modern-era line describes the same bonus; it isn't a second +2.
+* **Egypt, Ancient (+1 Food on Desert/River):** a tile that is both Desert and River still gets only +1.
+* **England (+2 Trade on Coast):** starts in the **Medieval** era. Each worked Coast tile then gives +2 trade, and Markets and Banks multiply it like any other trade. There is no second +2 in the Modern era.
 * **Greece (extra Great People):** Greece's first Great Person needs 180 culture instead of 240 (see [Culture, Borders and Loyalty](Culture-Borders-and-Loyalty#great-people)).
 * **America's starting Great Person** counts as one cultural milestone from turn 1.
 * **Mongolia's camps:** a barbarian camp Mongolia captures becomes a city only if no other city is within 2 tiles (see [Barbarians](Barbarians#clearing-a-camp)).

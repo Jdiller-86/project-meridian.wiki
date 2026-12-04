@@ -67,7 +67,7 @@ Prerequisites, unlocks and exact costs are in the [Technology Reference](Technol
 | --- | --- |
 | Celestial Navigation | Ships can enter Ocean. |
 | Navigation | Land units can embark onto Coast by themselves. |
-| Engineering | A road tile with a river gets +1 trade. (Current map generation doesn't place rivers, so this has no effect yet.) |
+| Engineering | A worked River tile with a road gets +1 trade. |
 | Industrialization | Earthworks. |
 | Railroads | Railways and powered freight. |
 | Economics | Lets you build the World Bank once you hold 12,500 gold. |

@@ -5,10 +5,7 @@ The short version: each computer civilization picks a **victory path**, shapes i
 ## Fair play
 
 * **Difficulty doesn't change how the AI thinks.** It changes the AI's economy (see [Starting a Campaign](Starting-a-Campaign#difficulty)), not its decisions.
-* **The AI mostly respects fog of war.** Its units and plans use what it has actually seen. There are three exceptions in the current build, where it reads the real map:
-  * picking the spot for a new city;
-  * looking for culture opportunities;
-  * counting the resources it could win in a war.
+* **The AI mostly respects fog of war.** Its units and plans use what it has seen. Where to found cities and what spoils a war might bring are judged from its own map. One exception remains: when it looks for culture opportunities near its cities, it checks the current owner of tiles it has explored, even ones it can't see right now.
 * **Ties are random but repeatable.** When two options score the same, the AI picks one with the game's seeded random number generator. The same seed and the same moves give the same game.
 
 ## A computer turn, in order

@@ -22,6 +22,15 @@ The map is a grid of square tiles drawn as diamonds. Each tile has eight neighbo
 * **Defense** applies to a unit defending on that tile. It counts toward the 50% cap on positional defense (see [Units and Combat](Units-and-Combat#defense-bonuses)).
 * **Mounted attack into** applies to Horsemen, Knights and Tanks attacking a unit *on* Plains.
 
+## Rivers
+
+Rivers rise in the hills or the deep interior and run to the sea along the tile grid. A river is drawn across each tile it passes through, and the tile report lists **River**.
+
+* A river doesn't change a tile's yields or movement by itself.
+* **Egypt** gets +1 food on every worked River tile (see [Civilizations](Civilizations#egypt)).
+* After **Engineering**, a worked River tile with a road gives +1 trade. This includes a city centre on a river.
+* Earthworks keep a tile's river.
+
 ## Movement
 
 Each unit has a number of movement points per turn. Entering a tile costs its move cost.
