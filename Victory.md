@@ -28,11 +28,11 @@ The ship can only land while you hold your **original capital**. If an enemy hol
 ## Economic
 
 1. Research **Economics**.
-2. Hold at least **11,000 gold**.
-3. Queue the **World Bank** in your **capital**. It isn't built with production: it needs **5 turns** at the front of the queue.
-4. You win at the end of a turn in which you hold 11,000+ gold and the World Bank stands in your capital.
+2. Reach a **net worth of 11,000 gold**: your treasury plus an **investment credit** of 50% of the gold you have spent rushing buildings and projects, on earthworks and on railways (rushed units don't count), up to 2,200 gold.
+3. Queue the **World Bank** in your **capital**. It isn't built with production: it needs **5 turns** at the front of the queue while your net worth stays at the goal.
+4. You win at the end of a turn in which your net worth is 11,000+ and the World Bank stands in your capital.
 
-If your treasury drops below 11,000 while the World Bank is being built, it leaves the queue and its count starts again from zero. Spending, losing a spy payroll or paying for peace can all break it.
+If your net worth dips below the goal while the World Bank is being built, construction pauses; completed turns are kept and it resumes once you recover. The Victory screen shows how much of your net worth comes from investment.
 
 ## Cultural
 
@@ -46,7 +46,32 @@ Milestones come from:
 | Completing a wonder (not spaceship modules) | +1 each |
 | A Great Person (see [Culture, Borders and Loyalty](Culture-Borders-and-Loyalty#great-people)) | +1 each |
 | A city flipping to you through loyalty | +1 each |
+| A cultural achievement (below) | +1 each, +1 more for the first civilization to earn it |
 | America's starting Great Person | +1 |
+
+### Cultural achievements
+
+| Achievement | Goal |
+| --- | --- |
+| Wonder Quarter | 4 wonders in one city |
+| Festival Circuit | Hold the Festival of Arts 5 times |
+| A Temple in Every Town | A Temple in 5 cities |
+| On the Airwaves | A Broadcast Tower in 3 cities |
+
+Each achievement is earned once. Your progress on each appears under the Cultural path on the Victory screen, and the cultural advisor points you at one that is a single step from completion. A met rival that is first to an achievement is announced.
+
+## Path charters
+
+When your civilization enters the Medieval era, you sign one **charter**. It is permanent; you may put the choice off until the next era. Computer courts sign the charter of the path they are pursuing, and a rival you have met announces its choice, so you can tell which race it has entered.
+
+| Charter | Suits | Effects |
+| --- | --- | --- |
+| Merchant Charter | Economic | +15% gold from trade; market, bank cost 25% less |
+| Patronage Charter | Cultural | +1 culture in every city; arts festival rests 2 fewer turns |
+| Academy Charter | Spaceflight | +15% science; apollo program, fuel, propulsion, habitat, life support cost 20% less; symposium rests 1 fewer turn |
+| Martial Charter | Domination | units cost 10% less |
+
+The Victory screen shows your charter under each path.
 
 ## Milestones along the way
 
@@ -68,7 +93,7 @@ Once a civilization looks close to winning, everyone else notices. When the cour
 A civilization counts as close to winning when any of these is true:
 
 * a spaceship is in flight, or it has 3 or more modules;
-* it has at least **half** of the 15 cultural milestones;
-* it has at least **75%** of the 11,000 gold, of the original capitals domination needs, or of the world's cities;
+* it has at least **half** of the 15 cultural milestones (seen only by courts with a delegation at your court or an alliance);
+* it has at least **75%** of the 11,000 gold net worth (also seen only through a delegation or alliance), of the original capitals domination needs, or of the world's cities;
 * it knows every technology;
 * one of its cities has the Apollo Program or the United Nations, or is building the World Bank.

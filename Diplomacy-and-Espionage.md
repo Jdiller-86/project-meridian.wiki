@@ -10,7 +10,7 @@ Between any two civilizations, relations are **peace**, **war** or **alliance**.
 | Friendship | 15 turns | +3 opinion each way; no war between you; no loyalty pressure; protects against spies. |
 | Denunciation | 15 turns | −4 opinion; blocks delegations, friendship and alliance. |
 | Resource deal | 15 turns | Supplies a resource; +2 opinion while active. |
-| Delegation | Until war | +2 opinion at the court that receives it. |
+| Delegation | Until war | +2 opinion at the court that receives it. The sender can read the receiver's treasury and cultural milestones. |
 
 A peace treaty, friendship, alliance or active resource deal lets both sides see each other's city centres.
 
@@ -63,7 +63,7 @@ Courts also remember specific dealings:
 
 | Action | Requirement | Effect |
 | --- | --- | --- |
-| **Delegation** | Peace, 10 gold, not denounced | +2 opinion at their court until war. Also earns the Currency insight. |
+| **Delegation** | Peace, 10 gold, not denounced | +2 opinion at their court until war. Opens their books: your Relationship view shows their gold and cultural milestones. Also earns the Currency insight. |
 | **Declare friendship** | Peace, not denounced, their opinion of you ≥ +1 | 15 turns, +3 each way, no war allowed. |
 | **Denounce** | Peace, no friendship or alliance | −4 opinion for 15 turns; blocks delegations, friendship and alliance. |
 | **Alliance** | Peace, an active friendship or resource deal, not denounced, their opinion ≥ +1 (or you're friends), and you're not close to winning | Defensive pact (below). |
@@ -174,3 +174,7 @@ After **Writing**, choose Espionage at a foreign court and target one of their c
 | **Sabotage** | Removes production from an ordinary building or unit in progress: up to 12 × your era. Not wonders, modules or projects. |
 
 The fee is paid and the cooldowns start whether or not the spy succeeds.
+
+## Court intelligence
+
+A court can read another civilization's **net worth** (treasury plus investment credit) and **cultural milestones** only while it has a delegation at that court or an alliance with it. That is how rivals decide whether you are close to an economic or cultural win (see [Victory](Victory#rivals-react-to-a-leader)). Ships, the World Bank under construction, and an Apollo Program they have seen stay public. The rule is the same for you: send a delegation to see a rival's books. A rival's delegation at your court is listed in Relationship.

@@ -82,6 +82,10 @@ The AI adopts the latest unlocked government that suits its style:
 
 See [Gold and Governments](Gold-and-Governments#governments).
 
+### Charter
+
+On entering the Medieval era, the AI signs the charter of the victory path it is pursuing (Merchant for economic, Patronage for cultural, Academy for spaceflight, Martial for domination). See [Victory](Victory#path-charters).
+
 ### City focus
 
 | Situation | Focus |
@@ -163,7 +167,9 @@ War desire is a score the AI keeps for each rival. **It declares war at 10.**
 
 ### Ganging up on a leader
 
-Once a civilization is close to winning (see [Victory](Victory#rivals-react-to-a-leader)), every AI:
+An AI judges a rival's net worth and cultural milestones only through its own delegation at that court or an alliance, as a player would. Spaceships, the World Bank under construction and an Apollo Program it has seen are public.
+
+Once it sees a civilization close to winning (see [Victory](Victory#rivals-react-to-a-leader)), every AI:
 
 * likes it 3 points less;
 * won't ally with it, and drops any alliance it has with it;
