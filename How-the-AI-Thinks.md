@@ -5,7 +5,7 @@ The short version: each computer civilization picks a **victory path**, shapes i
 ## Fair play
 
 * **Difficulty doesn't change how the AI thinks.** It changes the AI's economy (see [Starting a Campaign](Starting-a-Campaign#difficulty)), not its decisions.
-* **The AI mostly respects fog of war.** Its units and plans use what it has seen. Where to found cities and what spoils a war might bring are judged from its own map. One exception remains: when it looks for culture opportunities near its cities, it checks the current owner of tiles it has explored, even ones it can't see right now.
+* **The AI respects fog of war for troops.** Every AI decision is made from its own view: your units exist for it only where its sight reaches, so troops hidden in the fog don't change its plans. It judges your army from the troops it has seen plus a likely garrison for each of your cities it has charted. A hidden unit can still block its moves, just as one can block yours. It does know the terrain of the whole map, and when it looks for culture opportunities near its cities it checks the current owner of tiles it has explored, even ones it can't see right now.
 * **Ties are random but repeatable.** When two options score the same, the AI picks one with the game's seeded random number generator. The same seed and the same moves give the same game.
 
 ## A computer turn, in order
@@ -37,16 +37,16 @@ Every turn, the AI scores the four paths from 0 upward and follows the best. The
 
 | Path | Closeness is based on |
 | --- | --- |
-| Domination | Share of the original capitals it holds, plus a little for out-muscling its rivals |
+| Domination | Progress toward the original capitals domination needs, plus a little for out-muscling its rivals |
 | Spaceflight | Progress toward Space Flight, the Apollo Program and modules |
-| Economic | Treasury against 12,500 gold, Economics, Banking |
+| Economic | Treasury against 11,000 gold, Economics, Banking |
 | Cultural | Milestones against 15, Democracy, the United Nations |
 
 Then it adds:
 
 | Modifier | Effect |
 | --- | --- |
-| Style affinity | +0.16 to one path: Aggressive → Domination, Scholar → Spaceflight, Builder → Cultural, Maritime or Expansionist → Economic |
+| Style affinity | +0.16 to one path: Aggressive → Domination, Scholar → Spaceflight, Builder → Cultural, Maritime or Expansionist → Economic. An Aggressive court that holds at most one foreign capital by the Industrial era has stalled and loses this bonus, so its other strengths can pick a path. |
 | Temperament lean | ±0.12 per path |
 | Infrastructure in place | +0.02 per building, up to +0.12: Library/University/Research Lab for Spaceflight, Temple/Library/Broadcast Tower for Cultural, Market/Bank/Harbor for Economic |
 | No neighbour within 7 tiles | Domination −0.08, Spaceflight +0.03, Economic +0.02 |
@@ -108,7 +108,7 @@ Each option gets a score, and the city builds the highest.
 | Apollo Program | 50 |
 | Other wonders | 24 on a Cultural plan, 5 otherwise |
 
-* **Programs** (such as Festival of Arts) only as a finishing push toward its victory.
+* **Programs** (such as Festival of Arts) only as a finishing push toward its victory. Every city with the venue can run its own program at the same time.
 * **Earthworks** if the city has 2 or fewer adjacent land tiles.
 * **Caravans**, preferring foreign destinations. It commissions a **railway** when it has at least twice the quote in gold.
 * **Improvements** prefer a second copy of a resource it already has, so it has spares to trade.
@@ -116,7 +116,7 @@ Each option gets a score, and the city builds the highest.
 ### Spending gold
 
 * **Rush-buys** a building already in progress when it has the price plus 50 gold to spare.
-* **Saving for the World Bank:** on an Economic plan, with Economics known and between 20% and 100% of 12,500 gold, it stops spending on extras and won't pay out gold in trades.
+* **Saving for the World Bank:** on an Economic plan, with Economics known and between 20% and 100% of 11,000 gold, it stops spending on extras and won't pay out gold in trades.
 
 ## Diplomacy
 
@@ -127,7 +127,7 @@ For each civilization it knows, the AI runs through these checks:
 | **Cancel an alliance** | Its opinion of the ally turns negative, or the ally pulls ahead toward victory. |
 | **Declare war** | It has 3+ combat units and war desire ≥ 10 (9 against a leader close to winning). Aggressive leaders, or anyone with desire ≥ 14, declare at once. Others **denounce first** and declare 3 turns later. |
 | **Seek peace** | It's at war and its own peace assessment says yes (see [Diplomacy and Espionage](Diplomacy-and-Espionage#peace)). If its desire for peace is 3+ and it can afford the price, it pays for peace itself. |
-| **Demand tribute** | Aggressive leader or Domination plan, turn 25+, opinion ≤ 1, war desire within 4 of declaring, at least twice your strength, and a demand of at least 20 gold. |
+| **Demand tribute** | Aggressive leader or Domination plan, turn 25+, opinion ≤ 1, war desire within 4 of declaring, at least twice your strength (judged from the troops you have seen), and a demand of at least 20 gold. |
 | **Send a delegation** | Opinion > 0 and at least 35 gold. |
 | **Propose an alliance** | Opinion ≥ 3. |
 | **Declare friendship** | Opinion ≥ 4 and delegations in both capitals. |
@@ -178,7 +178,7 @@ Once per spy cooldown, the AI picks the best mission:
 
 | Mission | Score |
 | --- | --- |
-| Payroll against a rival holding 65%+ of 12,500 gold | +100: it always tries to drain a nearly rich rival |
+| Payroll against a rival holding 65%+ of 11,000 gold | +100: it always tries to drain a nearly rich rival |
 | Sabotage against an enemy at war | +25 |
 | Research | +15 |
 

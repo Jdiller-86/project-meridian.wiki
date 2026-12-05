@@ -54,7 +54,7 @@ Repeatable orders. Programs need their venue building and then rest before they 
 | Name | Era | Requires | Production | Upkeep | Effect |
 | --- | --- | --- | --- | --- | --- |
 | **Scholars’ Symposium** | Ancient | Writing | 24 | — | +36 science at a Library; rests 3 turns |
-| **Festival of Arts** | Ancient | — | 26 | — | +60 culture at a Temple; rests 6 turns |
+| **Festival of Arts** | Ancient | — | 26 | — | +45 culture at a Temple; rests 6 turns |
 | **Caravan** | Medieval | Currency | 24 | — | Outfit a reusable trading caravan. Open Trade in its home city to choose a surveyed overland route. Caravans build roads and bring home food or gold. |
 | **Trade Fair** | Medieval | Currency | 28 | — | +72 gold at a Market; rests 3 turns |
 

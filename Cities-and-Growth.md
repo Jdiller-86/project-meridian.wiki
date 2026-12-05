@@ -146,4 +146,4 @@ Three repeatable projects turn production into another yield. Each needs a host 
 | --- | --- | --- | --- | --- |
 | Scholars’ Symposium | Library | 24 | +36 science toward research | 3 turns |
 | Trade Fair | Market | 28 | +72 gold | 3 turns |
-| Festival of Arts | Temple | 26 | +60 culture in the city and the Great Person pool | 6 turns |
+| Festival of Arts | Temple | 26 | +45 culture in the city and the Great Person pool | 6 turns |

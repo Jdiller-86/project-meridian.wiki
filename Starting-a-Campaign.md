@@ -30,7 +30,7 @@ The game guarantees every starting position a fair opening:
 
 * The city tile is Grassland or Plains.
 * At least two neighbouring tiles are Grassland or Plains, and the first two neighbours are always passable land.
-* One luxury resource sits next to the start (each civilization gets a different one).
+* One luxury resource sits next to the start, chosen to suit the land around it and placed on a tile that still yields food (civilizations get different luxuries where the land allows).
 * **Horses** and **Iron** are placed two tiles away, reachable from the start.
 * The start has at least 24 connected land tiles around it.
 * Capitals are spaced up to 8 tiles apart where the map allows.

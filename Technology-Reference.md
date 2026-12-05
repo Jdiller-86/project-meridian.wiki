@@ -55,9 +55,9 @@ Researching your first technology of a later era moves your civilization into th
 | **Mass Production** | 980 | Electricity, Industrialization | Infantry | Radio, Nuclear Power, Computers | — |
 | **Radio** | 800 | Mass Production, Democracy | Broadcast Tower, Federal Republic (government), Technocracy (government), Planned Economy (government) | Computers | — |
 | **Nuclear Power** | 1150 | Electricity, Mass Production | Nuclear Plant | Rocketry | — |
-| **Rocketry** | 1220 | Flight, Nuclear Power | Apollo Program, Fuel, Propulsion | Space Flight | — |
+| **Rocketry** | 1600 | Flight, Nuclear Power | Apollo Program, Fuel, Propulsion | Space Flight | — |
 | **Computers** | 1300 | Radio, Mass Production | Research Lab, Habitat | Space Flight | — |
-| **Space Flight** | 1750 | Rocketry, Computers | Life Support | — | — |
+| **Space Flight** | 2500 | Rocketry, Computers | Life Support | — | — |
 
 ## Governments
 

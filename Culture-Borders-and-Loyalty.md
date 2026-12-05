@@ -13,7 +13,7 @@ Each city produces culture every turn. It does two jobs: it grows the city's **b
 | Broadcast Tower | +8 |
 | Egypt, Industrial era onward | +2 per Temple |
 | Egypt, Modern era | ×1.2 (rounded up) on the total |
-| Festival of Arts (one-off) | +60 |
+| Festival of Arts (one-off) | +45 |
 
 A city with none of these produces no culture, and its borders won't grow.
 

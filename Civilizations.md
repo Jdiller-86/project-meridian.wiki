@@ -21,7 +21,7 @@ Every civilization also has an AI personality. When the computer plays it, these
 
 **Leader:** Caesar · **Style:** Aggressive · **Colour:** `#b83227`
 
-**All Roads Lead to Rome:** +1 Culture in the capital. Starts knowing Writing.
+**All Roads Lead to Rome:** +1 Culture in the capital; Settlers train 30% faster. Starts knowing Writing.
 
 | Era | Bonus |
 | --- | --- |
@@ -49,8 +49,8 @@ City names: Rome, Veii, Antium, Cumae, Neapolis, Pompeii, Ravenna, Mediolanum, O
 | --- | --- |
 | Ancient | +1 Food on Desert/River |
 | Medieval | +1 Trade on Plains |
-| Industrial | +2 Culture per Temple |
-| Modern | +20% empire culture output |
+| Industrial | +1 Culture per Temple |
+| Modern | +5% empire culture output |
 
 | AI personality | Value |
 | --- | --- |
@@ -72,7 +72,7 @@ City names: Thebes, Memphis, Heliopolis, Alexandria, Elephantine, Byblos, Giza, 
 | Ancient | +1 Science on Coast, half-price Libraries |
 | Medieval | +1 Defense for Pikemen |
 | Industrial | +2 Science in Universities |
-| Modern | +25% Science |
+| Modern | +15% Science |
 
 | AI personality | Value |
 | --- | --- |
@@ -109,12 +109,12 @@ City names: Karakorum, Beshbalik, Turfan, Kashgar, Ulaanbaatar, Khovd, Uliastai,
 
 **Leader:** Elizabeth · **Style:** Maritime · **Colour:** `#8454a2`
 
-**Royal Navy:** +1 Move for naval units
+**Royal Navy:** +1 Move for naval units; Settlers train 30% faster.
 
 | Era | Bonus |
 | --- | --- |
 | Ancient | +1 Defense for Archers |
-| Medieval | Half-cost Navigation, +2 Trade on Coast |
+| Medieval | Half-cost Navigation, +3 Trade on Coast |
 | Industrial | +1 naval support |
 | Modern | Coastal trade multiplies with Banks |
 
@@ -154,7 +154,7 @@ City names: Washington, New York, Boston, Philadelphia, Baltimore, New Orleans, 
 A few civilization bonuses behave slightly differently from how their short descriptions read:
 
 * **Egypt, Ancient (+1 Food on Desert/River):** a tile that is both Desert and River still gets only +1.
-* **England (+2 Trade on Coast):** starts in the **Medieval** era. Each worked Coast tile then gives +2 trade, and Markets and Banks multiply it like any other trade. There is no second +2 in the Modern era.
+* **England (+3 Trade on Coast):** starts in the **Medieval** era. Each worked Coast tile then gives +3 trade, and Markets and Banks multiply it like any other trade. There is no second bonus in the Modern era.
 * **Greece (extra Great People):** Greece's first Great Person needs 180 culture instead of 240 (see [Culture, Borders and Loyalty](Culture-Borders-and-Loyalty#great-people)).
 * **America's starting Great Person** counts as one cultural milestone from turn 1.
 * **Mongolia's camps:** a barbarian camp Mongolia captures becomes a city only if no other city is within 2 tiles (see [Barbarians](Barbarians#clearing-a-camp)).

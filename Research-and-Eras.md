@@ -57,7 +57,7 @@ The path into the Modern era runs through **Electricity** (Economics + Engineeri
 | Ancient | Pottery, Bronze Working, Alphabet, Masonry, Horseback Riding, Writing, Celestial Navigation, Iron Working, Mathematics, Code of Laws | 25–60 |
 | Medieval | Currency, Construction, Feudalism, Chivalry, Engineering, Navigation, University, Monarchy, Banking | 100–205 |
 | Industrial | Gunpowder, Metallurgy, Economics, Steam Power, Rifling, Industrialization, Medicine, Democracy, Railroads | 250–490 |
-| Modern | Combustion, Electricity, Flight, Mass Production, Radio, Nuclear Power, Rocketry, Computers, Space Flight | 395–1,750 |
+| Modern | Combustion, Electricity, Flight, Mass Production, Radio, Nuclear Power, Rocketry, Computers, Space Flight | 395–2,500 |
 
 Prerequisites, unlocks and exact costs are in the [Technology Reference](Technology-Reference).
 
