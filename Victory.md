@@ -62,7 +62,7 @@ Each achievement is earned once. Your progress on each appears under the Cultura
 
 ## Path charters
 
-When your civilization enters the Medieval era, you sign one **charter**. It is permanent; you may put the choice off until the next era. Computer courts sign the charter of the path they are pursuing, and a rival you have met announces its choice, so you can tell which race it has entered.
+When your civilization enters the Medieval era, you sign one **charter**. It is permanent; you may put the choice off until the next era. Computer courts sign the charter of the path they are pursuing, and a rival you have met announces its choice, so you can tell which race it has entered. Scenarios offer no charters.
 
 | Charter | Suits | Effects |
 | --- | --- | --- |
