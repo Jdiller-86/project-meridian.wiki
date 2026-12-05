@@ -36,7 +36,7 @@ If your net worth dips below the goal while the World Bank is being built, const
 
 ## Cultural
 
-1. Earn **15 cultural milestones**.
+1. Earn **16 cultural milestones**.
 2. Hold the **United Nations** wonder (Democracy). Capturing the city that has it also counts.
 
 Milestones come from:
@@ -93,7 +93,7 @@ Once a civilization looks close to winning, everyone else notices. When the cour
 A civilization counts as close to winning when any of these is true:
 
 * a spaceship is in flight, or it has 3 or more modules;
-* it has at least **half** of the 15 cultural milestones (seen only by courts with a delegation at your court or an alliance);
+* it has at least **half** of the 16 cultural milestones (seen only by courts with a delegation at your court or an alliance);
 * it has at least **75%** of the 11,000 gold net worth (also seen only through a delegation or alliance), of the original capitals domination needs, or of the world's cities;
 * it knows every technology;
 * one of its cities has the Apollo Program or the United Nations, or is building the World Bank.
