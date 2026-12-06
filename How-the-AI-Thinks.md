@@ -98,7 +98,7 @@ Like a player, it must wait out the reform period before changing again within t
 Each option gets a score, and the city builds the highest.
 
 * **Emergency defender:** if the **threat** near a city (enemy strength within 4 tiles; enemy ships within 2 tiles of a coastal city) outweighs its garrison, it **buys** its best defender at once.
-* **Settlers:** up to (3 for Expansionist leaders, 2 for others) + era Settlers at a time, scored by how many good city sites remain.
+* **Settlers:** up to (3 for Expansionist leaders, 2 for others) + era Settlers at a time, scored by how many good city sites remain. A Settler heads for the best site it knows within 12 tiles: food-rich land first, then a river and any luxury or strategic resource the court lacks, the same survey that places your suggested-site pennants (see [Cities and Growth](Cities-and-Growth#suggested-city-sites)).
 * **Buildings** each have a base value scaled by the infrastructure weight and the plan. It's careful with buildings whose upkeep it can't afford.
 * **Wonders:**
 

@@ -6,6 +6,18 @@ Move a Settler (or Pioneer) to a land tile and choose **Found City**. The site m
 * unclaimed or inside your own borders;
 * at least **3 steps** from every other city (a city 2 steps away blocks it).
 
+### Suggested city sites
+
+While one of your Settlers is selected, up to three pennants mark good city sites within reach (the best has a red pennant). Hover a pennant to read why it was chosen:
+
+* how many plots can feed a citizen (2+ food), the main thing that lets a city grow;
+* a river through the site, or coast for a Harbor and ships;
+* a luxury or strategic resource you don't have yet, and what it does (for example *first Silk: +1 happiness cap in every city*);
+* other resources in reach, land shared with nearby cities, plots still unexplored, and hostile units or camps nearby;
+* how far away it is.
+
+The pennants use only what you have explored, and they are the same reckoning the computer courts use to choose their own sites. They are suggestions: any legal tile can still be settled. Turn them off under **Settings → Map → City site suggestions**.
+
 The first city you found is your capital. A new city starts at population 1 with 100 loyalty. Founding removes any improvement on the tile.
 
 Training a Settler needs a city of **at least 2 population** and takes one population when the Settler is completed (or bought). America builds Settlers 50% faster.
