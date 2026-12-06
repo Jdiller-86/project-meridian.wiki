@@ -49,7 +49,7 @@ Each unit has a number of movement points per turn. Entering a tile costs its mo
 * **Roads** are laid by caravans (see [Trade, Caravans and Railroads](Trade-Caravans-and-Railroads)). A road only speeds travel between two road tiles that are joined in that direction.
 * **Railroads** only count when both tiles have track and the track is joined between them. Stepping onto a railway from an ordinary road costs the normal road price.
 * **Mountains** are impassable except to Riflemen and Infantry, for whom entering a peak always ends the turn, even along a railroad. Aircraft fly over them.
-* **Shorelines.** Before Navigation, land units can only cross water aboard a Galley or Caravel. After Navigation, a land unit can step onto Coast by itself (it travels in a small boat). Stepping from land to water or water to land always uses the rest of the turn. Ocean always needs a transport.
+* **Shorelines.** Before Navigation, land units can only cross water aboard a Galley or Caravel (later a Troopship). After Navigation, a land unit can step onto Coast by itself (it travels in a small boat). Stepping from land to water or water to land always uses the rest of the turn. Ocean always needs a transport.
 * **Ships** stay on Coast until **Celestial Navigation**, which opens Ocean to every ship you own.
 * **Groups** moving together travel at the pace of their slowest member and can only enter tiles every member can enter.
 * **Stacking.** Outside cities, each tile holds one military unit. Civilians (Settlers, Scouts) can share a tile with an escort. Cities can hold any number of units. Moving onto an adjacent friendly military unit that still has moves swaps the two.

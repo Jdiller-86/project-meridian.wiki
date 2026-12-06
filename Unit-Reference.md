@@ -16,11 +16,12 @@ Production is the hammer cost in a city. Attack and defense are base strength be
 | **Pikeman** | Medieval | Feudalism | 1 | 4 | 1 | 35 | — | land | Musketman | — |
 | **Knight** | Medieval | Chivalry | 4 | 2 | 2 | 45 | Horses, Iron | land | Tank | Mounted |
 | **Catapult** | Medieval | Mathematics | 4 | 1 | 1 | 40 | — | land | Cannon | +50% vs walled cities (half vs unwalled) |
-| **Caravel** | Medieval | Navigation | 2 | 2 | 4 | 45 | — | naval | Cruiser | Carries 3 |
+| **Caravel** | Medieval | Navigation | 2 | 2 | 4 | 45 | — | naval | Troopship | Carries 3 |
 | **Musketman** | Industrial | Gunpowder | 4 | 5 | 1 | 55 | Saltpeter | land | Rifleman | Ignores City Walls |
 | **Cannon** | Industrial | Metallurgy | 6 | 2 | 1 | 60 | Iron, Saltpeter | land | Artillery | Ignores City Walls; +50% vs cities |
 | **Rifleman** | Industrial | Rifling | 6 | 7 | 1 | 70 | — | land | Infantry | Ignores City Walls; Climbs mountains |
-| **Cruiser** | Industrial | Steam Power | 7 | 7 | 4 | 80 | Coal | naval | Radar Cruiser (refit) | +25% coastal support |
+| **Cruiser** | Industrial | Steam Power | 7 | 7 | 4 | 80 | Coal | naval | Radar Cruiser (refit) | +25% coastal support; carries no troops |
+| **Troopship** | Industrial | Steam Power | 2 | 5 | 5 | 60 | — | naval | Assault Transport (refit) | Carries 4 |
 | **Infantry** | Modern | Mass Production | 8 | 10 | 1 | 90 | — | land | Motorized Infantry (refit) | Ignores City Walls; Climbs mountains |
 | **Tank** | Modern | Combustion | 12 | 8 | 3 | 110 | Oil | land | Stabilized Tank (refit) | Mounted; 2 attacks per turn; Ignores City Walls |
 | **Artillery** | Modern | Industrialization | 10 | 3 | 2 | 95 | Oil | land | Fire-control Artillery (refit) | Ranged: 2 tiles, 3 HP per hit; Ignores City Walls; +50% vs cities |
@@ -35,6 +36,7 @@ A field refit is the last upgrade step. Cities never train it: you pay gold to r
 | **Pioneer** | Settler | Medieval | Construction | 0 | 1 | 3 | 55 | 45 gold (×2.5 for an Army) | Reach a promising city site faster with a surveying party. |
 | **Pathfinder** | Scout | Ancient | Mathematics | 0 | 1 | 4 | 26 | 43 gold (×2.5 for an Army) | Survey farther each turn and spot new terrain from an extra tile away. |
 | **Radar Cruiser** | Cruiser | Modern | Radio | 7 | 9 | 4 | 110 | 75 gold (×2.5 for an Army) | Detect ships farther offshore and hold a contested coast under heavier fire. |
+| **Assault Transport** | Troopship | Modern | Combustion | 2 | 7 | 6 | 85 | 65 gold (×2.5 for an Army) | Carry a modern landing force farther each turn and survive the crossing under fire. Carries 4. |
 | **Motorized Infantry** | Infantry | Modern | Computers | 8 | 11 | 2 | 115 | 65 gold (×2.5 for an Army) | Redeploy faster between threatened cities while retaining mountain access. |
 | **Stabilized Tank** | Tank | Modern | Computers | 14 | 9 | 3 | 145 | 85 gold (×2.5 for an Army) | Use improved fire control to hit harder on both attacks each turn. |
 | **Fire-control Artillery** | Artillery | Modern | Computers | 12 | 3 | 2 | 125 | 75 gold (×2.5 for an Army) | Concentrate more accurate fire on enemy strongholds while retaining the city attack bonus. |
@@ -54,7 +56,7 @@ Price = (target cost − current cost) × 2 + 15 gold, rounded up, × 2.5 for an
 | Pikeman | Musketman | Gunpowder | 55 | 138 |
 | Knight | Tank | Combustion | 145 | 363 |
 | Catapult | Cannon | Metallurgy | 55 | 138 |
-| Caravel | Cruiser | Steam Power | 85 | 213 |
+| Caravel | Troopship | Steam Power | 45 | 113 |
 | Musketman | Rifleman | Rifling | 45 | 113 |
 | Cannon | Artillery | Industrialization | 85 | 213 |
 | Rifleman | Infantry | Mass Production | 55 | 138 |
