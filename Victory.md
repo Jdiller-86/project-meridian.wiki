@@ -60,18 +60,9 @@ Milestones come from:
 
 Each achievement is earned once. Your progress on each appears under the Cultural path on the Victory screen, and the cultural advisor points you at one that is a single step from completion. A met rival that is first to an achievement is announced.
 
-## Path charters
+## Governments and victory paths
 
-When your civilization enters the Medieval era, you sign one **charter**. It is permanent; you may put the choice off until the next era. Computer courts sign the charter of the path they are pursuing, and a rival you have met announces its choice, so you can tell which race it has entered. Scenarios offer no charters.
-
-| Charter | Suits | Effects |
-| --- | --- | --- |
-| Merchant Charter | Economic | +15% gold from trade; market, bank cost 25% less |
-| Patronage Charter | Cultural | +1 culture in every city; arts festival rests 2 fewer turns |
-| Academy Charter | Spaceflight | +15% science; apollo program, fuel, propulsion, habitat, life support cost 20% less; symposium rests 1 fewer turn |
-| Martial Charter | Domination | units cost 10% less |
-
-The Victory screen shows your charter under each path.
+From the Medieval era on, each era offers one government suited to each victory path; its perk speeds that path while it is in power. Under each path, the Victory screen names that government and can adopt it in one step. A met rival that adopts one announces it, so you can tell which race it has entered. See [Gold and Governments](Gold-and-Governments#government-perks).
 
 ## Milestones along the way
 

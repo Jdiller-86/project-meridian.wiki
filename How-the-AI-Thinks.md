@@ -72,7 +72,7 @@ Then it adds:
 
 ### Government
 
-The AI adopts the latest unlocked government that suits its style:
+From the Medieval era on, the AI adopts the newest unlocked government whose perk suits the victory path it is pursuing. Before that, or if none is open, it adopts the latest government that suits its style:
 
 | Style | Government focus |
 | --- | --- |
@@ -82,9 +82,7 @@ The AI adopts the latest unlocked government that suits its style:
 
 See [Gold and Governments](Gold-and-Governments#governments).
 
-### Charter
-
-On entering the Medieval era, the AI signs the charter of the victory path it is pursuing (Merchant for economic, Patronage for cultural, Academy for spaceflight, Martial for domination). See [Victory](Victory#path-charters).
+Like a player, it must wait out the reform period before changing again within the same era.
 
 ### City focus
 

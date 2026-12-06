@@ -46,7 +46,7 @@ If paying the turn's upkeep would leave the treasury below zero, the **most expe
 
 ## Governments
 
-You start with no government. Researching each **civic** offers three governments; you can adopt any one you have unlocked at any time, and switch back and forth freely.
+You start with no government. Code of Laws offers three governments; Monarchy, Democracy and Radio each offer four, one suited to each victory path. You can adopt any government you have unlocked, but see [Reform period](#reform-period) below.
 
 Every government gives each of your cities a flat bonus to one yield and a flat penalty to another, every turn.
 
@@ -58,15 +58,39 @@ Every government gives each of your cities a flat bonus to one yield and a flat 
 | Monarchy | Monarchy (Medieval) | +3 production, −1 gold |
 | Merchant League | Monarchy | +3 gold, −1 science |
 | Scholastic Council | Monarchy | +3 science, −1 production |
+| Court of Patrons | Monarchy | +2 culture, −1 gold |
 | Democracy | Democracy (Industrial) | +4 science, −1 production |
 | Customs Union | Democracy | +4 gold, −1 production |
 | Workers’ Council | Democracy | +4 production, −1 science |
+| Constitutional Monarchy | Democracy | +3 culture, −1 gold |
 | Federal Republic | Radio (Modern) | +5 gold, −1 science |
 | Technocracy | Radio | +5 science, −1 gold |
 | Planned Economy | Radio | +5 production, −1 gold |
+| Cultural Commonwealth | Radio | +4 culture, −1 production |
 
 * The science and production modifiers are added before the difficulty yield bonus, so they scale with it. The gold modifier isn't scaled.
 * Because the effect is per city, governments are worth more the more cities you have. With 8 cities, Technocracy is +40 science and −8 gold a turn.
 * A city's production can't drop below 1, and its science can't drop below 0.
+
+### Government perks
+
+From the Medieval era on, every government also carries a **perk** suited to one victory path. The perk applies only while that government is in power.
+
+| Family | Suits | Perk |
+| --- | --- | --- |
+| Monarchy, Workers’ Council, Planned Economy | Domination | Units cost 10% less production |
+| Merchant League, Customs Union, Federal Republic | Economic | +15% gold from trade; Market and Bank cost 25% less |
+| Scholastic Council, Democracy, Technocracy | Spaceflight | +15% science; Apollo Program and spaceship modules cost 20% less; Scholars’ Symposium rests 1 fewer turn; +1 more science in cities of 8+ population |
+| Court of Patrons, Constitutional Monarchy, Cultural Commonwealth | Cultural | Festival of Arts rests 2 fewer turns; +1 more culture in cities of 8+ population |
+
+The Victory screen names the government that speeds each path and can adopt it in one step.
+
+### Reform period
+
+After changing government you must wait **10 turns** before adopting another government of the same or an older era. A government from a newer era is always open, so reaching a new era never makes you wait.
+
+### Tradition
+
+A government held for **20 turns** becomes a tradition: every city gains **+1 more** of its yield for as long as it stays in power. The Technology Tree and the Victory screen count down to it, and the turn report announces it.
 
 How the AI picks its government is described in [How the AI Thinks](How-the-AI-Thinks#government-and-city-management).
