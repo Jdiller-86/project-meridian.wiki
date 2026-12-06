@@ -25,8 +25,8 @@ Researching your first technology of a later era moves your civilization into th
 | **Construction** | 130 | Masonry, Currency | Aqueduct | Feudalism, Engineering, Monarchy, Medicine | — |
 | **Feudalism** (civic) | 135 | Construction, Iron Working | Pikeman | Chivalry, Gunpowder | — |
 | **Chivalry** | 160 | Feudalism, Horseback Riding | Knight | — | — |
-| **Engineering** | 155 | Construction, Mathematics | engineering | Gunpowder, Electricity | — |
-| **Navigation** | 100 | Mathematics, Celestial Navigation | Caravel, coastal embarkation | Steam Power | — |
+| **Engineering** | 155 | Construction, Mathematics | Crossbowman, river-road trade | Gunpowder, Electricity | — |
+| **Navigation** | 100 | Mathematics, Celestial Navigation | Caravel, Frigate, coastal embarkation | Steam Power | — |
 | **University** | 170 | Writing, Currency | University | Monarchy, Banking | Build a Library (−25%) |
 | **Monarchy** (civic) | 175 | Construction, University | Monarchy (government), Merchant League (government), Scholastic Council (government) | Democracy | — |
 | **Banking** | 205 | University, Currency | Bank | Economics | Complete a round trip to a foreign city (−25%) |
@@ -36,11 +36,11 @@ Researching your first technology of a later era moves your civilization into th
 | Technology | Base cost | Prerequisites | Unlocks | Leads to | Insight |
 | --- | --- | --- | --- | --- | --- |
 | **Gunpowder** | 250 | Engineering, Feudalism | Musketman, Saltpeter | Metallurgy, Rifling | — |
-| **Metallurgy** | 295 | Gunpowder | Cannon | Steam Power, Rifling | — |
+| **Metallurgy** | 295 | Gunpowder | Cannon, Bastion | Steam Power, Rifling | — |
 | **Economics** | 295 | Banking | Adam Smith’s Trading Company, World Bank | Industrialization, Medicine, Electricity | — |
 | **Steam Power** | 345 | Metallurgy, Navigation | Cruiser, Coal | Industrialization, Railroads, Combustion | — |
-| **Rifling** | 365 | Gunpowder, Metallurgy | Rifleman | Combustion | — |
-| **Industrialization** | 415 | Steam Power, Economics | Factory, Artillery, earthworks | Railroads, Mass Production | — |
+| **Rifling** | 365 | Gunpowder, Metallurgy | Rifleman, Cavalry | Combustion | — |
+| **Industrialization** | 415 | Steam Power, Economics | Factory, Gatling Gun, Artillery, earthworks, +1 food on Farms/Pastures/Fisheries | Railroads, Mass Production | — |
 | **Medicine** | 370 | Economics, Construction | Hospital | Democracy | — |
 | **Democracy** (civic) | 395 | Medicine, Monarchy | United Nations, Democracy (government), Customs Union (government), Workers’ Council (government) | Radio | — |
 | **Railroads** | 490 | Steam Power, Industrialization | rail network | — | — |
@@ -51,7 +51,7 @@ Researching your first technology of a later era moves your civilization into th
 | --- | --- | --- | --- | --- | --- |
 | **Combustion** | 460 | Steam Power, Rifling | Tank, Oil | Flight | — |
 | **Electricity** | 395 | Economics, Engineering | Power Plant | Flight, Mass Production, Nuclear Power | — |
-| **Flight** | 900 | Combustion, Electricity | Aircraft | Rocketry | — |
+| **Flight** | 900 | Combustion, Electricity | Aircraft, Air Defense | Rocketry | — |
 | **Mass Production** | 980 | Electricity, Industrialization | Infantry | Radio, Nuclear Power, Computers | — |
 | **Radio** | 800 | Mass Production, Democracy | Broadcast Tower, Federal Republic (government), Technocracy (government), Planned Economy (government) | Computers | — |
 | **Nuclear Power** | 1150 | Electricity, Mass Production | Nuclear Plant | Rocketry | — |
