@@ -59,7 +59,7 @@ Attacking a tile with only a Settler on it always succeeds. The Settler is destr
 | Coastal bombardment | Attacker, when your Cruisers are in water next to the target | +25% per Cruiser, up to +50% |
 | Position | Defender | Terrain + Fortify + Archer garrison, **capped at +50%** |
 | Palace | Defender in its capital | +15% (on top of the cap) |
-| City Walls | Defender in a walled city | +50% (on top of the cap) |
+| Defensive building | Defender in the city; only the strongest building that holds against the attacker counts | City Walls +50% (not against gunpowder units), Bastion +75% (land and sea), Air Defense +100% (Aircraft only); on top of the cap |
 
 ### Defense bonuses
 

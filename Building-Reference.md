@@ -9,7 +9,7 @@ One of each per city. Gold upkeep is charged every turn.
 | Name | Era | Requires | Production | Upkeep | Effect |
 | --- | --- | --- | --- | --- | --- |
 | **Granary** | Ancient | Pottery | 40 | 1 | keeps 50% of the growth threshold; +1 food on worked Grassland/Plains |
-| **City Walls** | Ancient | Masonry | 45 | 0 | +50% city defense |
+| **City Walls** | Ancient | Masonry | 45 | 0 | +50% city defense; breached by gunpowder units (Musketman and later); replaced by the Bastion |
 | **Library** | Ancient | Writing | 55 | 1 | +2 science; +50% science; +2 culture/turn |
 | **Courthouse** | Ancient | Code of Laws | 60 | 1 | +3 loyalty protection |
 | **Temple** | Ancient | — | 40 | 1 | +2 culture/turn; +2 happiness cap |
@@ -20,10 +20,12 @@ One of each per city. Gold upkeep is charged every turn.
 | **Aqueduct** | Medieval | Construction | 70 | 1 | +2 happiness cap |
 | **Factory** | Industrial | Industrialization | 90 | 2 | +50% production |
 | **Hospital** | Industrial | Medicine | 100 | 2 | +4 happiness cap |
+| **Bastion** | Industrial | Metallurgy | 80 | 1 | +75% city defense against any land or sea attack; replaces City Walls |
 | **Power Plant** | Modern | Electricity | 130 | 2 | +50% production |
 | **Research Lab** | Modern | Computers | 140 | 3 | +6 science; +50% science |
 | **Broadcast Tower** | Modern | Radio | 90 | 2 | +8 culture/turn |
 | **Nuclear Plant** | Modern | Nuclear Power | 150 | 3 | +100% production |
+| **Air Defense** | Modern | Flight | 90 | 1 | +100% city defense against Aircraft only |
 
 ## Wonders
 

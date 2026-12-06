@@ -123,14 +123,16 @@ How a deposit becomes supply is covered in [Trade, Caravans and Railroads](Trade
 
 Each time a city grows, it earns one improvement to build on its land. Improvements add their bonus to the tile and, on a matching luxury or strategic deposit, supply one extra copy.
 
+Improvements improve with later technology, so developed land keeps pace with the eras; the bracketed bonuses add up.
+
 | Improvement | Built on | Bonus | Matching resources | Extra copies |
 | --- | --- | --- | --- | --- |
-| **Farm** | Grassland, Plains | +1 food | Wheat, Spices | +1 |
-| **Woodcutters’ camp** | Forest | +1 production | — | — |
-| **Mine** | Hills | +1 production | Iron, Coal, Stone, Gold Ore, Gems, Saltpeter | +1 |
-| **Fishery** | Coast | +1 food | Fish | — |
-| **Pasture** | Tundra | +1 food | Cattle, Horses | +1 |
-| **Trading post** | Desert | +1 trade | Silk, Wine, Dye, Ivory, Oil | +1 |
+| **Farm** | Grassland, Plains | +1 food (+1 Industrialization, +1 Electricity) | Wheat, Spices | +1 |
+| **Woodcutters’ camp** | Forest | +1 production (+1 Railroads) | — | — |
+| **Mine** | Hills | +1 production (+1 Railroads, +1 Electricity) | Iron, Coal, Stone, Gold Ore, Gems, Saltpeter | +1 |
+| **Fishery** | Coast | +1 food (+1 Industrialization) | Fish | — |
+| **Pasture** | Tundra | +1 food (+1 Industrialization) | Cattle, Horses | +1 |
+| **Trading post** | Desert | +1 trade (+1 Economics) | Silk, Wine, Dye, Ivory, Oil | +1 |
 
 Where you can build:
 
