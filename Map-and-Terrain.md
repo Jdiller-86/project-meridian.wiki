@@ -99,6 +99,26 @@ A resource changes the yield of the tile it sits on. Strategic resources only ap
 
 How a deposit becomes supply is covered in [Trade, Caravans and Railroads](Trade-Caravans-and-Railroads#resource-supply).
 
+### How many you need
+
+* **Luxury:** one copy of each kind. Each *different* luxury adds +1 to every city's happiness cap, so one more citizen in each city can work a plot. A second copy of the same luxury adds nothing at home.
+* **Strategic:** one connected copy lets every city train as many of the units that need it as it likes. Without one, those units can't be trained and queued orders wait.
+* Copies beyond the first are **spares**. A matching improvement on a connected deposit can supply a second copy.
+
+### Why trade them
+
+* A supply agreement lasts 15 turns. Selling a spare earns gold or goods from a court that lacks it, improves relations with that court while it runs, and lets you propose an alliance.
+* Giving a resource as a gift earns goodwill for 15 turns.
+* Buying a luxury you lack raises every city's happiness cap at once.
+* Keep one copy of each strategic resource: exporting your last stops your own cities from training the units that need it.
+
+### Reading resources in the game
+
+* Hovering over a resource icon on the map shows what it does and how many copies you have, including spares.
+* A gold spark on an icon marks a luxury or strategic resource you don't have yet.
+* The **Resources** list at the foot of the City overview shows what you hold, the effect of each, your spares, the luxuries you lack and the units a missing strategic resource blocks.
+* The Codex entry for each resource has *How many you need* and *Trading* sections.
+
 ## Tile improvements
 
 Each time a city grows, it earns one improvement to build on its land. Improvements add their bonus to the tile and, on a matching luxury or strategic deposit, supply one extra copy.
