@@ -35,7 +35,7 @@ One in the world (Apollo Program: one per civilization). Each finished wonder ad
 | --- | --- | --- | --- | --- | --- |
 | **Adam Smith’s Trading Company** | Industrial | Economics | 130 | — | +100% trade |
 | **United Nations** | Industrial | Democracy | 200 | — | Secure cultural victory once your civilization has earned the required cultural milestones. |
-| **World Bank** | Industrial | Economics | 5 turns | — | Maintain 12,500 gold and complete five turns of construction in your capital. |
+| **World Bank** | Industrial | Economics | 5 turns | — | Hold an 11,000 gold net worth through five funded turns of construction in your capital. |
 | **Apollo Program** | Modern | Rocketry | 125 | — | Enables construction of spaceship modules across your empire. |
 
 ## Spaceship modules
@@ -63,7 +63,7 @@ Repeatable orders. Programs need their venue building and then rest before they 
 ## Notes
 
 * **Nuclear Plant** replaces the Power Plant's +50%: with both, only the Nuclear Plant's +100% counts, and a city with a Nuclear Plant cannot build a Power Plant.
-* **World Bank** is not built with production. It needs 12,500 gold in the treasury and five turns at the front of your capital's queue. If the treasury drops below 12,500 it leaves the queue and its count restarts.
+* **World Bank** is not built with production. It needs a net worth of 11,000 gold (treasury plus investment credit) and five funded turns at the front of your capital's queue. If net worth dips below the goal, construction pauses and resumes when it recovers; completed turns are kept.
 * **Caravan** is limited by population: one caravan plus one more per 6 citizens across your empire. See [Trade, Caravans and Railroads](Trade-Caravans-and-Railroads).
 
 
